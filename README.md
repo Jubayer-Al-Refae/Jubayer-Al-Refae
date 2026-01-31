@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋, I'm Jubayer!
 
-<!--
-**Jubayer-Al-Refae/Jubayer-Al-Refae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=Jubayer.Jubayer)
 
-Here are some ideas to get you started:
+## 🚀 About Me
+- I'm a passionate learner in **Python, AI, and Data Science**.
+- Exploring **Machine Learning, Deep Learning, and Programming**.
+- Always curious about new technologies and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💻 Tech Stack
+- **Languages:** Python
+- **Tools & Platforms:** Git, GitHub, PyChram, VS Code
+
+## 🌱 Currently Learning
+- Object-Oriented Programming (OOP)
+- Advanced Data Science & AI techniques
+
+## 🔗 Connect with me
+- [Facebook](https://www.facebook.com/jubayar.refiee.9)
+
+---
+
+*"Code is like humor. When you have to explain it, it’s bad."* 😄
